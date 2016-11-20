@@ -6,7 +6,7 @@ These are the following functions :
 
 [start](https://github.com/DarrenRainey/Simple-Script/wiki/Basics-:-Start)
 [say](https://github.com/DarrenRainey/Simple-Script/wiki/Basics-:-Say)
-delay
+[delay](https://github.com/DarrenRainey/Simple-Script/wiki/Basics-:-Delay)
 start-infinite-loop
 end-infinite-loop
 end
