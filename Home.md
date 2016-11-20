@@ -5,8 +5,8 @@ This Wiki is a guide on how to use my programming language
 These are the following functions : 
 
 [start](https://github.com/DarrenRainey/Simple-Script/wiki/Basics-:-Start)
-say message
-delay seconds
+[say](https://github.com/DarrenRainey/Simple-Script/wiki/Basics-:-Say)
+delay
 start-infinite-loop
 end-infinite-loop
 end
