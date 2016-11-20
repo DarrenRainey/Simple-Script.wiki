@@ -4,7 +4,7 @@ This Wiki is a guide on how to use my programming language
 
 These are the following functions : 
 
-start
+[start](https://github.com/DarrenRainey/Simple-Script/wiki/Basics-:-Start)
 say message
 delay seconds
 start-infinite-loop
