@@ -9,4 +9,4 @@ These are the following functions :
 [delay](https://github.com/DarrenRainey/Simple-Script/wiki/Basics-:-Delay)
 [start-infinite-loop](https://github.com/DarrenRainey/Simple-Script/wiki/Basics-:-Start-Infinte-Loop)
 [end-infinite-loop](https://github.com/DarrenRainey/Simple-Script/wiki/Basics-:-End-Infinite-Loop)
-end
+[end](https://github.com/DarrenRainey/Simple-Script/wiki/Basics-:-End)
